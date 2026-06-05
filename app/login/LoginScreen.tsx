@@ -42,7 +42,9 @@ export function LoginScreen() {
           <div className={styles.showcaseGlow} />
 
           <div className={styles.showcaseHeader}>
-            <div className={styles.mark}>Tp</div>
+            <div className={styles.mark} aria-hidden="true">
+              Tp
+            </div>
             <div className={styles.brandMeta}>
               <span className={styles.eyebrow}>Paradise Studio</span>
               <h1 className={styles.brandTitle}>Turnistica</h1>
@@ -50,7 +52,7 @@ export function LoginScreen() {
           </div>
 
           <p className={styles.brandText}>
-            L'accesso è pensato per il lavoro quotidiano in salone: rapido, pulito e senza schermate inutili. Una volta entrata, trovi subito chi è operativo oggi e chi lo sarà domani.
+            L&apos;accesso è pensato per il lavoro quotidiano in salone: rapido, pulito e senza schermate inutili. Una volta entrata, trovi subito chi è operativo oggi e chi lo sarà domani.
           </p>
 
           <div className={styles.previewWrap} aria-hidden="true">
@@ -90,7 +92,7 @@ export function LoginScreen() {
           <div className={styles.cardHeader}>
             <span className={styles.eyebrow}>Accesso locale</span>
             <h2 className={styles.cardTitle}>Accesso riservato</h2>
-            <p className={styles.cardSubtitle}>Archivio e foto restano salvati su questo computer. Il codice non viene mostrato a schermo e l'app può essere aperta anche da tablet e telefoni della stessa rete.</p>
+            <p className={styles.cardSubtitle}>Archivio e foto restano salvati su questo computer. Il codice non viene mostrato a schermo e l&apos;app può essere aperta anche da tablet e telefoni della stessa rete.</p>
           </div>
 
           <form onSubmit={onSubmit} autoComplete="off" className={styles.form}>
@@ -115,7 +117,7 @@ export function LoginScreen() {
             </button>
           </form>
 
-          <p className={styles.meta}>Apri il server su questo Mac e poi usa l'indirizzo locale mostrato nell'app sugli altri dispositivi della stessa Wi‑Fi/LAN.</p>
+          <p className={styles.meta}>Apri il server su questo Mac e poi usa l&apos;indirizzo locale mostrato nell&apos;app sugli altri dispositivi della stessa Wi‑Fi/LAN.</p>
         </section>
       </div>
     </main>
