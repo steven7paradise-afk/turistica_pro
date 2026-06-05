@@ -529,11 +529,21 @@ export function TurnisticaApp({ user, initialSchedule, initialVersions }: Props)
       </section>
 
       <section className={`${styles.toolbar} noPrint`}>
-        <button type="button" onClick={undo} disabled={readOnly || past.length === 0}>
-          Undo
+        <button
+          type="button"
+          onClick={undo}
+          disabled={readOnly || past.length === 0}
+          aria-label="Annulla (Ctrl+Z)"
+        >
+          Annulla
         </button>
-        <button type="button" onClick={redo} disabled={readOnly || future.length === 0}>
-          Redo
+        <button
+          type="button"
+          onClick={redo}
+          disabled={readOnly || future.length === 0}
+          aria-label="Ripristina (Ctrl+Shift+Z)"
+        >
+          Ripristina
         </button>
       </section>
 

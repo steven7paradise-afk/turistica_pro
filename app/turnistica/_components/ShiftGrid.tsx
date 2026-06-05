@@ -395,12 +395,20 @@ function ScreenTable(
                             const value = shiftIdFromAssignment(assignment);
                             const active = props.menu?.employeeId === employee.id && props.menu?.dateISO === dateISO;
 
+                            const formattedDate = parseISODate(dateISO).toLocaleDateString("it-IT", {
+                              weekday: "long",
+                              day: "numeric",
+                              month: "long"
+                            });
+                            const caption = cellCaption(assignment);
+                            const labelStatus = caption ? `: ${caption}` : ": Libero";
+
                             return (
                               <td key={dateISO} className={`${styles.shiftCell} ${weekend ? styles.weekendCell : ""}`}>
                                 <div className={styles.cellInner}>
                                   <button
                                     type="button"
-                                    aria-label={`Turno ${employee.fullName} ${dateISO}`}
+                                    aria-label={`Turno ${employee.fullName} del ${formattedDate}${labelStatus}`}
                                     aria-haspopup={props.readOnly ? undefined : "dialog"}
                                     aria-expanded={active}
                                     disabled={props.readOnly}
@@ -492,7 +500,9 @@ function PrintMonthTable(props: Props) {
     <div className="print-month-only">
       <div className={`${styles.printHeader} tp-print-header`}>
         <div className={`${styles.printBrandBlock} tp-print-brand-block`}>
-          <span className={`${styles.printBrandMark} tp-print-brand-mark`}>Tp</span>
+          <span className={`${styles.printBrandMark} tp-print-brand-mark`} aria-hidden="true">
+            Tp
+          </span>
           <div>
             <span className={`${styles.printKicker} tp-print-kicker`}>Paradise Studio</span>
             <h2 className={`${styles.printTitle} tp-print-title`}>TABELLA TURNISTICA ({props.titleForPrint})</h2>
@@ -586,7 +596,7 @@ function PrintMonthTable(props: Props) {
         ))}
       </div>
 
-      <p className={`${styles.printLegend} tp-print-legend-note`}>PDF mensile ottimizzato per A4 landscape. I controlli dell'app non vengono inclusi nella stampa.</p>
+      <p className={`${styles.printLegend} tp-print-legend-note`}>PDF mensile ottimizzato per A4 landscape. I controlli dell&apos;app non vengono inclusi nella stampa.</p>
     </div>
   );
 }
