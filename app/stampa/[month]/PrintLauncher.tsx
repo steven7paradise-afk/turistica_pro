@@ -40,7 +40,7 @@ export function PrintLauncher({ monthLabel }: Props) {
     <div className={styles.toolbar}>
       <div>
         <strong>{monthLabel}</strong>
-        <p className={styles.toolbarText}>Questa vista e dedicata solo al PDF mensile. Sidebar e controlli dell'app non vengono inclusi.</p>
+        <p className={styles.toolbarText}>Questa vista è dedicata solo al PDF mensile. Sidebar e controlli dell&apos;app non vengono inclusi.</p>
       </div>
       <div className={styles.toolbarActions}>
         <button type="button" className={styles.toolbarButton} onClick={() => window.print()}>

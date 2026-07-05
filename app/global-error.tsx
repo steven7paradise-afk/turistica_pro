@@ -10,9 +10,9 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
         <main className={styles.page}>
           <section className={styles.card}>
             <span className={styles.eyebrow}>Turnistica Paradise</span>
-            <h1 className={styles.title}>C'e stato un problema temporaneo.</h1>
+            <h1 className={styles.title}>C&apos;è stato un problema temporaneo.</h1>
             <p className={styles.text}>
-              La pagina non si e caricata correttamente. Riprova ora oppure apri direttamente una sezione dell'app.
+              La pagina non si è caricata correttamente. Riprova ora oppure apri direttamente una sezione dell&apos;app.
             </p>
             <div className={styles.actions}>
               <button type="button" className={styles.primary} onClick={() => reset()}>

@@ -529,11 +529,11 @@ export function TurnisticaApp({ user, initialSchedule, initialVersions }: Props)
       </section>
 
       <section className={`${styles.toolbar} noPrint`}>
-        <button type="button" onClick={undo} disabled={readOnly || past.length === 0}>
-          Undo
+        <button type="button" onClick={undo} disabled={readOnly || past.length === 0} aria-label="Annulla ultima modifica (Ctrl+Z)">
+          Annulla <small aria-hidden="true" style={{ opacity: 0.6, marginLeft: '4px' }}>(Ctrl+Z)</small>
         </button>
-        <button type="button" onClick={redo} disabled={readOnly || future.length === 0}>
-          Redo
+        <button type="button" onClick={redo} disabled={readOnly || future.length === 0} aria-label="Ripristina modifica (Ctrl+Shift+Z)">
+          Ripristina <small aria-hidden="true" style={{ opacity: 0.6, marginLeft: '4px' }}>(Ctrl+Shift+Z)</small>
         </button>
       </section>
 
@@ -610,7 +610,7 @@ export function TurnisticaApp({ user, initialSchedule, initialVersions }: Props)
         }}
       />
 
-      {toast ? <div className={styles.toast}>{toast}</div> : null}
+      {toast ? <div className={styles.toast} role="status" aria-live="polite">{toast}</div> : null}
     </main>
   );
 }

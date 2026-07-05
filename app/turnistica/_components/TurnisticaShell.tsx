@@ -71,7 +71,7 @@ export function TurnisticaShell({ user, logoutEnabled, children }: Props) {
 
       <aside id="turnistica-mobile-sidebar" className={`${styles.sidebar} ${mobileMenuOpen ? styles.sidebarOpen : ""} tp-shell-sidebar`}>
         <div className={styles.brandCard}>
-          <div className={styles.brandMark}>Tp</div>
+          <div className={styles.brandMark} aria-hidden="true">Tp</div>
           <div className={styles.brandText}>
             <span className={styles.brandEyebrow}>Paradise Studio</span>
             <h1 className={styles.brandTitle}>Turnistica</h1>
