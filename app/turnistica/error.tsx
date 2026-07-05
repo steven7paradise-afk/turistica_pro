@@ -8,8 +8,8 @@ export default function TurnisticaError({ reset }: { error: Error & { digest?: s
     <main className={styles.page}>
       <section className={styles.card}>
         <span className={styles.eyebrow}>Turnistica Paradise</span>
-        <h1 className={styles.title}>Questa sezione non si e aperta correttamente.</h1>
-        <p className={styles.text}>Puoi riprovare subito oppure entrare in un'altra pagina del gestionale.</p>
+        <h1 className={styles.title}>Questa sezione non si è aperta correttamente.</h1>
+        <p className={styles.text}>Puoi riprovare subito oppure entrare in un&apos;altra pagina del gestionale.</p>
         <div className={styles.actions}>
           <button type="button" className={styles.primary} onClick={() => reset()}>
             Riprova

@@ -14,6 +14,7 @@ import {
   isWeekend,
   parseISODate,
   printLabel,
+  assignmentLabel,
   shiftIdFromAssignment,
   STORE_LABELS
 } from "@/app/turnistica/_lib/utils";
@@ -400,7 +401,7 @@ function ScreenTable(
                                 <div className={styles.cellInner}>
                                   <button
                                     type="button"
-                                    aria-label={`Turno ${employee.fullName} ${dateISO}`}
+                                    aria-label={`${employee.fullName}, ${parseISODate(dateISO).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" })}: ${assignmentLabel(assignment)}`}
                                     aria-haspopup={props.readOnly ? undefined : "dialog"}
                                     aria-expanded={active}
                                     disabled={props.readOnly}
@@ -586,7 +587,7 @@ function PrintMonthTable(props: Props) {
         ))}
       </div>
 
-      <p className={`${styles.printLegend} tp-print-legend-note`}>PDF mensile ottimizzato per A4 landscape. I controlli dell'app non vengono inclusi nella stampa.</p>
+      <p className={`${styles.printLegend} tp-print-legend-note`}>PDF mensile ottimizzato per A4 landscape. I controlli dell&apos;app non vengono inclusi nella stampa.</p>
     </div>
   );
 }
